@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /HotelHUB/static/html/
+Allow: /HotelHUB/templates/epic2/
+Allow: /HotelHUB/templates/epic4/events.html
+Allow: /HotelHUB/templates/epic5/services.html
+Disallow: /HotelHUB/api/
+Disallow: /HotelHUB/templates/epic1/
+Disallow: /HotelHUB/templates/epic3/
+Disallow: /HotelHUB/templates/epic6/
+Disallow: /HotelHUB/templates/epic7/
+Disallow: /HotelHUB/templates/epic8/
+Sitemap: http://localhost:8081/HotelHUB/sitemap.xml

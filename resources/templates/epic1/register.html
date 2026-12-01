@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register · HotelHUB</title>
+  <meta name="description" content="Create a HotelHUB guest account.">
+  <link rel="stylesheet" href="../../static/css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../static/html/home.html">
+        <span class="brand-logo"><img src="../../static/images/logo.jpg" alt="" width="573" height="573"></span>
+        <span class="brand-name">HotelHUB<span>Stay well</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="../../static/html/home.html">Home</a>
+        <a href="../epic2/rooms.html">Rooms</a>
+        <a href="../epic4/events.html">Events</a>
+        <a href="../epic5/services.html">Services</a>
+        <a href="../epic3/my-bookings.html" class="for-customer">My bookings</a>
+        <a href="../../static/html/contact.html">Contact</a>
+        <a href="../epic7/dashboard.html" class="for-staff">Desk</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-ghost for-guest">Log in</a>
+        <a href="register.html" class="btn btn-primary for-guest">Register</a>
+        <a href="profile.html" class="btn for-user">Account</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="auth-shell">
+      <aside class="auth-aside" style="--auth-image:url('../../static/images/hh-lobby-about-9d1f60.jpg')">
+        <p class="eyebrow">Guest account</p>
+        <h1>Register once, then book in your name.</h1>
+        <p>A reservation must belong to a registered guest. Your password is stored only as a hash.</p>
+      </aside>
+      <div class="auth-panel">
+        <form class="auth-card form" method="post" action="register.html">
+          <div>
+            <p class="eyebrow">Register</p>
+            <h2>Create your account</h2>
+          </div>
+          <div class="alert alert-error" role="alert" hidden>
+            <div>
+              <strong>Please correct this form.</strong>
+              <p>Check the highlighted fields and try again.</p>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="full-name">Full name</label>
+            <input id="full-name" name="fullName" type="text" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="form-field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="077 123 4567" required>
+            <p class="hint">Sri Lankan mobile or landline. Colombo landlines start with 011.</p>
+          </div>
+          <div class="form-field">
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text" autocomplete="username" minlength="3" required>
+          </div>
+          <div class="form-field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+            <ul class="password-rules">
+              <li data-rule="length">At least 8 characters</li>
+              <li data-rule="mix">A letter and a number</li>
+            </ul>
+          </div>
+          <div class="form-field">
+            <label for="confirm">Confirm password</label>
+            <input id="confirm" name="confirmPassword" type="password" autocomplete="new-password" required>
+          </div>
+          <label class="choice">
+            <input type="checkbox" name="terms" required>
+            <span>I agree to the booking terms and privacy policy.</span>
+          </label>
+          <p class="hint"><a href="../../static/html/terms.html">Read the terms</a> and <a href="../../static/html/privacy.html">privacy policy</a>.</p>
+          <button class="btn btn-primary btn-block" type="submit">Create account</button>
+          <p class="auth-switch">Already registered? <a href="login.html">Log in</a></p>
+        </form>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>HotelHUB</h2>
+        <p>Hotel De Plaza, Payagala.</p>
+      </div>
+      <div>
+        <h3>Stay</h3>
+        <ul>
+          <li><a href="../epic2/rooms.html">Rooms</a></li>
+          <li><a href="../epic4/events.html">Events and weddings</a></li>
+          <li><a href="../epic5/services.html">Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <ul>
+          <li>149/1, Kuda Payagala</li>
+          <li>Payagala</li>
+          <li><a href="tel:+94741152614">+94741152614</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>House</h3>
+        <ul>
+          <li><a href="../../static/html/about.html">About</a></li>
+          <li><a href="../../static/html/contact.html">Contact</a></li>
+          <li><a href="login.html">Account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <span>© 2026 HotelHUB</span>
+      <span>Rates in LKR</span>
+    </div>
+  </footer>
+    <script src="../../static/js/nav.js"></script>
+  <script src="../../static/js/validation.js"></script>
+  <script src="../../static/js/api.js"></script>
+</body>
+</html>

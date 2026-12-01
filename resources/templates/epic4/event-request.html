@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Event request · HotelHUB</title>
+  <meta name="description" content="Request an event date at HotelHUB.">
+  <link rel="stylesheet" href="../../static/css/main.css">
+</head>
+<body data-role="customer">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../static/html/home.html">
+        <span class="brand-logo"><img src="../../static/images/logo.jpg" alt="" width="573" height="573"></span>
+        <span class="brand-name">HotelHUB<span>Stay well</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="../../static/html/home.html">Home</a>
+        <a href="../epic2/rooms.html">Rooms</a>
+        <a href="events.html" aria-current="page">Events</a>
+        <a href="../epic5/services.html">Services</a>
+        <a href="../epic3/my-bookings.html" class="for-customer">My bookings</a>
+        <a href="../../static/html/contact.html">Contact</a>
+        <a href="../epic7/dashboard.html" class="for-staff">Desk</a>
+      </nav>
+      <div class="header-actions">
+        <a href="../epic1/login.html" class="btn btn-ghost for-guest">Log in</a>
+        <a href="../epic1/register.html" class="btn btn-primary for-guest">Register</a>
+        <a href="../epic1/profile.html" class="btn for-user">Account</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container page">
+          <header class="page-header">
+      <div>
+        <p class="eyebrow">Event request</p>
+        <h1>Ask for a date and a venue.</h1>
+        <p>Tell us the guest count and the services you need. The coordinator replies with a quotation.</p>
+      </div>
+      
+    </header>
+      <div class="event-layout">
+        <form class="card card-body form" method="post" action="event-request.html">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="type">Event type</label>
+              <select id="type" name="eventType">
+                <option>Wedding</option>
+                <option>Banquet</option>
+                <option>Meeting</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="venue">Venue</label>
+              <select id="venue" name="eventVenueId">
+                <option value="">Loading venues…</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="start">Starts</label>
+              <input id="start" name="eventStart" type="datetime-local" required>
+            </div>
+            <div class="form-field">
+              <label for="end">Ends</label>
+              <input id="end" name="eventEnd" type="datetime-local" required>
+            </div>
+            <div class="form-field">
+              <label for="guests">Guest count</label>
+              <input id="guests" name="guestCount" type="number" min="1" required>
+            </div>
+            <div class="form-field">
+              <label for="package">Package</label>
+              <select id="package" name="eventPackageId">
+                <option value="">No package yet</option>
+              </select>
+            </div>
+            <div class="form-field span-2">
+              <label for="services">Requested services</label>
+              <textarea id="services" name="requestedServices" placeholder="Flowers, extra seating, a projector"></textarea>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Submit request</button>
+          </div>
+        </form>
+        <aside class="quote-note">
+          <h2>What happens next</h2>
+          <p>The request stays pending until the event coordinator checks the calendar. Overlapping confirmed events are refused.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>HotelHUB</h2>
+        <p>Hotel De Plaza, Payagala.</p>
+      </div>
+      <div>
+        <h3>Stay</h3>
+        <ul>
+          <li><a href="../epic2/rooms.html">Rooms</a></li>
+          <li><a href="events.html">Events and weddings</a></li>
+          <li><a href="../epic5/services.html">Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <ul>
+          <li>149/1, Kuda Payagala</li>
+          <li>Payagala</li>
+          <li><a href="tel:+94741152614">+94741152614</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>House</h3>
+        <ul>
+          <li><a href="../../static/html/about.html">About</a></li>
+          <li><a href="../../static/html/contact.html">Contact</a></li>
+          <li><a href="../../static/html/terms.html">Terms</a></li>
+          <li><a href="../../static/html/privacy.html">Privacy</a></li>
+          <li><a href="../../static/html/cookies.html">Cookies</a></li>
+          <li><a href="../epic1/login.html">Account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <span>© 2026 HotelHUB</span>
+      <span>Rates in LKR</span>
+    </div>
+  </footer>
+    <script src="../../static/js/nav.js"></script>
+  <script src="../../static/js/validation.js"></script>
+  <script src="../../static/js/api.js"></script>
+</body>
+</html>

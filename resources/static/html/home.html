@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hotel De Plaza · Rooms and events in Payagala</title>
+  <meta name="description" content="Book a room, plan an event, or request a guest service at Hotel De Plaza in Payagala. Rates in LKR.">
+  <link rel="canonical" href="http://localhost:8081/HotelHUB/static/html/home.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hotel De Plaza · Stay well">
+  <meta property="og:description" content="Rooms, celebrations, and guest services at 149/1, Kuda Payagala.">
+  <meta property="og:url" content="http://localhost:8081/HotelHUB/static/html/home.html">
+  <meta property="og:image" content="http://localhost:8081/HotelHUB/static/images/hh-hero-colombo-7c2a91.jpg">
+  <link rel="stylesheet" href="../css/main.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Hotel","name":"Hotel De Plaza","url":"http://localhost:8081/HotelHUB/static/html/home.html","telephone":"+94741152614","email":"hotedeplaza@gmail.com","address":{"@type":"PostalAddress","streetAddress":"149/1, Kuda Payagala","addressLocality":"Payagala","addressCountry":"LK"}}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="home.html">
+        <span class="brand-logo"><img src="../images/logo.jpg" alt="" width="573" height="573"></span>
+        <span class="brand-name">HotelHUB<span>Stay well</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="home.html" aria-current="page">Home</a>
+        <a href="../../templates/epic2/rooms.html">Rooms</a>
+        <a href="../../templates/epic4/events.html">Events</a>
+        <a href="../../templates/epic5/services.html">Services</a>
+        <a href="../../templates/epic3/my-bookings.html" class="for-customer">My bookings</a>
+        <a href="contact.html">Contact</a>
+        <a href="../../templates/epic7/dashboard.html" class="for-staff">Desk</a>
+      </nav>
+      <div class="header-actions">
+        <a href="../../templates/epic1/login.html" class="btn btn-ghost for-guest">Log in</a>
+        <a href="../../templates/epic1/register.html" class="btn btn-primary for-guest">Register</a>
+        <a href="../../templates/epic1/profile.html" class="btn for-user">Account</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" style="--hero-image:url('../images/hh-hero-colombo-7c2a91.jpg')">
+      <div class="container">
+        <p class="eyebrow">Payagala</p>
+        <h1 class="display">Hotel De Plaza, Payagala.</h1>
+        <p class="lede">Rooms, events, and guest services. Rates in LKR.</p>
+        <form class="booking-search" method="get" action="../../templates/epic2/rooms.html">
+          <div class="alert alert-error" role="alert" hidden style="grid-column:1/-1">
+            <div>
+              <strong>Please correct this search.</strong>
+              <p>Choose valid dates and a guest count.</p>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="check-in">Check in</label>
+            <input id="check-in" name="checkIn" type="date" required>
+          </div>
+          <div class="form-field">
+            <label for="check-out">Check out</label>
+            <input id="check-out" name="checkOut" type="date" required>
+          </div>
+          <div class="form-field">
+            <label for="guests">Guests</label>
+            <input id="guests" name="guestCount" type="number" min="1" max="5" value="2" required>
+          </div>
+          <div class="form-field">
+            <label for="room-type">Room</label>
+            <select id="room-type" name="roomType">
+              <option value="">Any type</option>
+              <option>Standard Single</option>
+              <option>Standard Double</option>
+              <option>Deluxe</option>
+              <option>Suite</option>
+              <option>Family</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" type="submit">Search</button>
+        </form>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container intro-band">
+        <div class="intro-panel" role="img" aria-label="Hotel courtyard in warm evening light" style="--intro-image:url('../images/hh-courtyard-evening-3e8b14.jpg')"></div>
+        <div class="stack">
+          <p class="eyebrow">The house</p>
+          <h2>Rooms, events, and a quiet stay.</h2>
+          <p>Search available rooms, request a venue, or ask the desk for a service.</p>
+          <div class="cluster">
+            <a class="btn btn-dark" href="../../templates/epic2/rooms.html">Browse rooms</a>
+            <a class="btn" href="about.html">About the hotel</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Rooms</p>
+            <h2>A place for the night</h2>
+          </div>
+          <a class="btn" href="../../templates/epic2/rooms.html">View all rooms</a>
+        </div>
+        <div class="room-grid">
+          <p class="empty-state">Loading rooms…</p>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container highlight-grid">
+        <article class="highlight">
+          <strong>Events</strong>
+          <p>Weddings in the ballroom, ceremonies in the garden, and meetings upstairs.</p>
+          <a href="../../templates/epic4/events.html">See venues</a>
+        </article>
+        <article class="highlight">
+          <strong>Services</strong>
+          <p>Airport transfer, an extra bed, laundry, breakfast, and flowers.</p>
+          <a href="../../templates/epic5/services.html">See services</a>
+        </article>
+        <article class="highlight">
+          <strong>Your stay</strong>
+          <p>Register once, then follow the booking from request to check-out.</p>
+          <a href="../../templates/epic1/register.html">Create an account</a>
+        </article>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="contact-strip">
+          <div>
+            <p class="eyebrow">Front desk</p>
+            <h2>149/1, Kuda Payagala, Payagala</h2>
+            <p>+94741152614 · hotedeplaza@gmail.com</p>
+          </div>
+          <div class="stack">
+            <a class="btn btn-primary" href="contact.html">Contact the hotel</a>
+            <a class="btn" href="../../templates/epic4/event-request.html" style="--btn-bg:#fffdf9;--btn-ink:#1c1712">Plan an event</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>HotelHUB</h2>
+        <p>Hotel De Plaza, Payagala.</p>
+      </div>
+      <div>
+        <h3>Stay</h3>
+        <ul>
+          <li><a href="../../templates/epic2/rooms.html">Rooms</a></li>
+          <li><a href="../../templates/epic4/events.html">Events and weddings</a></li>
+          <li><a href="../../templates/epic5/services.html">Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <ul>
+          <li>149/1, Kuda Payagala</li>
+          <li>Payagala</li>
+          <li><a href="tel:+94741152614">+94741152614</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>House</h3>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="cookies.html">Cookies</a></li>
+          <li><a href="../../templates/epic1/login.html">Account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <span>© 2026 HotelHUB</span>
+      <span>Rates in LKR</span>
+    </div>
+  </footer>
+    <script src="../js/nav.js"></script>
+  <script src="../js/validation.js"></script>
+  <script src="../js/api.js"></script>
+</body>
+</html>

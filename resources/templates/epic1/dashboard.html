@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My account · HotelHUB</title>
+  <meta name="description" content="Customer dashboard for bookings, events, payments, and notifications.">
+  <link rel="stylesheet" href="../../static/css/main.css">
+</head>
+<body data-role="customer">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../static/html/home.html">
+        <span class="brand-logo"><img src="../../static/images/logo.jpg" alt="" width="573" height="573"></span>
+        <span class="brand-name">HotelHUB<span>Stay well</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="../../static/html/home.html">Home</a>
+        <a href="../epic2/rooms.html">Rooms</a>
+        <a href="../epic4/events.html">Events</a>
+        <a href="../epic5/services.html">Services</a>
+        <a href="../epic3/my-bookings.html" class="for-customer">My bookings</a>
+        <a href="../../static/html/contact.html">Contact</a>
+        <a href="../epic7/dashboard.html" class="for-staff">Desk</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-ghost for-guest">Log in</a>
+        <a href="register.html" class="btn btn-primary for-guest">Register</a>
+        <a href="profile.html" class="btn for-user" aria-current="page">Account</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container page">
+          <header class="page-header">
+      <div>
+        <p class="eyebrow">Guest</p>
+        <h1>Your stays.</h1>
+        <p>Your next stay, open requests, and anything the desk still needs from you.</p>
+      </div>
+      
+    </header>
+      <div class="dash-layout">
+        <nav class="dash-nav" aria-label="Account">
+        <a href="dashboard.html" aria-current="page">Overview</a>
+        <a href="../epic3/my-bookings.html">Bookings</a>
+        <a href="../epic4/event-request.html">Events</a>
+        <a href="../epic6/payment-status.html">Payments</a>
+        <a href="../epic8/notifications.html">Notifications</a>
+        <a href="profile.html">Profile</a>
+      </nav>
+        <div>
+          <div class="stat-grid">
+            <article class="stat"><span class="faint">Next stay</span><b>—</b></article>
+            <article class="stat"><span class="faint">Open bookings</span><b>0</b></article>
+            <article class="stat"><span class="faint">Balance</span><b>0</b></article>
+            <article class="stat"><span class="faint">Notices</span><b>0</b></article>
+          </div>
+          <div class="dash-split">
+            <section class="stack">
+              <h2>Current booking</h2>
+              <article class="card card-body stack-sm stack">
+                <p>Loading your next stay…</p>
+                <a href="../epic3/my-bookings.html">Open bookings</a>
+              </article>
+            </section>
+            <section class="stack">
+              <h2>Notices</h2>
+              <ul class="notice-list">
+                <li><p>Loading notices…</p></li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>HotelHUB</h2>
+        <p>Hotel De Plaza, Payagala.</p>
+      </div>
+      <div>
+        <h3>Stay</h3>
+        <ul>
+          <li><a href="../epic2/rooms.html">Rooms</a></li>
+          <li><a href="../epic4/events.html">Events and weddings</a></li>
+          <li><a href="../epic5/services.html">Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <ul>
+          <li>149/1, Kuda Payagala</li>
+          <li>Payagala</li>
+          <li><a href="tel:+94741152614">+94741152614</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>House</h3>
+        <ul>
+          <li><a href="../../static/html/about.html">About</a></li>
+          <li><a href="../../static/html/contact.html">Contact</a></li>
+          <li><a href="../../static/html/terms.html">Terms</a></li>
+          <li><a href="../../static/html/privacy.html">Privacy</a></li>
+          <li><a href="../../static/html/cookies.html">Cookies</a></li>
+          <li><a href="login.html">Account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <span>© 2026 HotelHUB</span>
+      <span>Rates in LKR</span>
+    </div>
+  </footer>
+    <script src="../../static/js/nav.js"></script>
+  <script src="../../static/js/validation.js"></script>
+  <script src="../../static/js/api.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staff users · HotelHUB</title>
+  <meta name="description" content="Manage HotelHUB staff users.">
+  <link rel="stylesheet" href="../../static/css/main.css">
+</head>
+<body data-role="administrator">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../static/html/home.html">
+        <span class="brand-logo"><img src="../../static/images/logo.jpg" alt="" width="573" height="573"></span>
+        <span class="brand-name">HotelHUB<span>Stay well</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="../../static/html/home.html">Home</a>
+        <a href="../epic2/rooms.html">Rooms</a>
+        <a href="../epic4/events.html">Events</a>
+        <a href="../epic5/services.html">Services</a>
+        <a href="../epic3/my-bookings.html" class="for-customer">My bookings</a>
+        <a href="../../static/html/contact.html">Contact</a>
+        <a href="dashboard.html" class="for-staff" aria-current="page">Desk</a>
+      </nav>
+      <div class="header-actions">
+        <a href="../epic1/login.html" class="btn btn-ghost for-guest">Log in</a>
+        <a href="../epic1/register.html" class="btn btn-primary for-guest">Register</a>
+        <a href="../epic1/profile.html" class="btn for-user">Account</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container page">
+          <header class="page-header">
+      <div>
+        <p class="eyebrow">Staff</p>
+        <h1>Who can open the desk.</h1>
+        <p>A customer profile cannot be switched onto a staff role.</p>
+      </div>
+      
+    </header>
+      <div class="booking-layout">
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption class="sr-only">Staff users</caption>
+            <thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Kasun Jayasuriya</td><td>desk@hotelhub.local</td><td>Reception</td><td><span class="badge badge-available">Active</span></td></tr>
+              <tr><td>Dilini Rajapaksa</td><td>events@hotelhub.local</td><td>Event Coordinator</td><td><span class="badge badge-available">Active</span></td></tr>
+              <tr><td>Fathima Nazeer</td><td>finance@hotelhub.local</td><td>Finance</td><td><span class="badge badge-available">Active</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <form class="card card-body form" method="post" action="users.html">
+          <h2>Add a staff user</h2>
+          <div class="form-field"><label for="name">Full name</label><input id="name" name="fullName" required></div>
+          <div class="form-field"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+          <div class="form-field"><label for="username">Username</label><input id="username" name="username" minlength="3" required></div>
+          <div class="form-field">
+            <label for="role">Role</label>
+            <select id="role" name="roleId">
+              <option value="2">Reception</option>
+              <option value="3">Event Coordinator</option>
+              <option value="4">Finance</option>
+              <option value="5">Manager</option>
+              <option value="6">Administrator</option>
+            </select>
+          </div>
+          <div class="form-field"><label for="password">Temporary password</label><input id="password" name="password" type="password" minlength="8" required></div>
+          <button class="btn btn-primary" type="submit">Create user</button>
+        </form>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>HotelHUB</h2>
+        <p>Hotel De Plaza, Payagala.</p>
+      </div>
+      <div>
+        <h3>Stay</h3>
+        <ul>
+          <li><a href="../epic2/rooms.html">Rooms</a></li>
+          <li><a href="../epic4/events.html">Events and weddings</a></li>
+          <li><a href="../epic5/services.html">Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <ul>
+          <li>149/1, Kuda Payagala</li>
+          <li>Payagala</li>
+          <li><a href="tel:+94741152614">+94741152614</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>House</h3>
+        <ul>
+          <li><a href="../../static/html/about.html">About</a></li>
+          <li><a href="../../static/html/contact.html">Contact</a></li>
+          <li><a href="../../static/html/terms.html">Terms</a></li>
+          <li><a href="../../static/html/privacy.html">Privacy</a></li>
+          <li><a href="../../static/html/cookies.html">Cookies</a></li>
+          <li><a href="../epic1/login.html">Account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <span>© 2026 HotelHUB</span>
+      <span>Rates in LKR</span>
+    </div>
+  </footer>
+    <script src="../../static/js/nav.js"></script>
+  <script src="../../static/js/validation.js"></script>
+  <script src="../../static/js/api.js"></script>
+</body>
+</html>

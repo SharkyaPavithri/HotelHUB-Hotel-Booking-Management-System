@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Operations · HotelHUB</title>
+  <meta name="description" content="HotelHUB operational dashboard.">
+  <link rel="stylesheet" href="../../static/css/main.css">
+</head>
+<body data-role="manager">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../static/html/home.html">
+        <span class="brand-logo"><img src="../../static/images/logo.jpg" alt="" width="573" height="573"></span>
+        <span class="brand-name">HotelHUB<span>Stay well</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="../../static/html/home.html">Home</a>
+        <a href="../epic2/rooms.html">Rooms</a>
+        <a href="../epic4/events.html">Events</a>
+        <a href="../epic5/services.html">Services</a>
+        <a href="../epic3/my-bookings.html" class="for-customer">My bookings</a>
+        <a href="../../static/html/contact.html">Contact</a>
+        <a href="dashboard.html" class="for-staff" aria-current="page">Desk</a>
+      </nav>
+      <div class="header-actions">
+        <a href="../epic1/login.html" class="btn btn-ghost for-guest">Log in</a>
+        <a href="../epic1/register.html" class="btn btn-primary for-guest">Register</a>
+        <a href="../epic1/profile.html" class="btn for-user">Account</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container page">
+          <header class="page-header">
+      <div>
+        <p class="eyebrow">Administrator</p>
+        <h1>The live house.</h1>
+        <p>Arrivals, messages, payments, and staff tools.</p>
+      </div>
+      <p class="hint" id="live-stamp">Updating…</p>
+    </header>
+      <div class="stat-grid">
+        <article class="stat"><span class="faint">Arrivals today</span><b>—</b></article>
+        <article class="stat"><span class="faint">In house</span><b>—</b></article>
+        <article class="stat"><span class="faint">Occupancy now</span><b>—</b></article>
+        <article class="stat"><span class="faint">Collected today</span><b>—</b></article>
+        <article class="stat"><span class="faint">Pending stays</span><b>—</b></article>
+        <article class="stat"><span class="faint">New messages</span><b>—</b></article>
+        <article class="stat"><span class="faint">Open guest needs</span><b>—</b></article>
+        <article class="stat"><span class="faint">Registered guests</span><b>—</b></article>
+      </div>
+      <div class="dash-split">
+        <section class="card card-body">
+          <h2>What just changed</h2>
+          <ul class="notice-list" id="live-activity">
+            <li><p>Loading activity…</p></li>
+          </ul>
+        </section>
+        <section class="stack">
+          <a class="card card-body" href="../epic8/staff-alerts.html"><h2>Guest issues</h2><p>Contact messages and stay needs for the desk.</p></a>
+          <a class="card card-body" href="../epic3/check-in.html"><h2>Arrivals</h2><p>Confirm, check in, and check out.</p></a>
+          <a class="card card-body" href="../epic5/staff-requests.html"><h2>Service needs</h2><p>Transfers, breakfast, extra beds.</p></a>
+          <a class="card card-body" href="users.html"><h2>Staff users</h2><p>Create reception, finance, and managers.</p></a>
+          <a class="card card-body" href="customers.html"><h2>Guests</h2><p>Every registered customer.</p></a>
+          <a class="card card-body" href="../epic6/balances.html"><h2>Money</h2><p>Invoices and outstanding balances.</p></a>
+          <a class="card card-body" href="../epic2/room-form.html"><h2>Rooms</h2><p>Add or change room stock.</p></a>
+          <a class="card card-body" href="../epic8/occupancy-report.html"><h2>Reports</h2><p>Occupancy, revenue, and events.</p></a>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>HotelHUB</h2>
+        <p>Hotel De Plaza, Payagala.</p>
+      </div>
+      <div>
+        <h3>Stay</h3>
+        <ul>
+          <li><a href="../epic2/rooms.html">Rooms</a></li>
+          <li><a href="../epic4/events.html">Events and weddings</a></li>
+          <li><a href="../epic5/services.html">Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <ul>
+          <li>149/1, Kuda Payagala</li>
+          <li>Payagala</li>
+          <li><a href="tel:+94741152614">+94741152614</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>House</h3>
+        <ul>
+          <li><a href="../../static/html/about.html">About</a></li>
+          <li><a href="../../static/html/contact.html">Contact</a></li>
+          <li><a href="../../static/html/terms.html">Terms</a></li>
+          <li><a href="../../static/html/privacy.html">Privacy</a></li>
+          <li><a href="../../static/html/cookies.html">Cookies</a></li>
+          <li><a href="../epic1/login.html">Account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <span>© 2026 HotelHUB</span>
+      <span>Rates in LKR</span>
+    </div>
+  </footer>
+    <script src="../../static/js/nav.js"></script>
+  <script src="../../static/js/validation.js"></script>
+  <script src="../../static/js/api.js"></script>
+</body>
+</html>

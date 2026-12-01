@@ -1,0 +1,114 @@
+.dash-layout {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.dash-nav {
+  position: sticky;
+  top: calc(var(--header-h) + 1rem);
+  display: grid;
+  gap: 0.25rem;
+  padding: var(--space-3);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.dash-nav a {
+  text-decoration: none;
+  color: var(--ink-soft);
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-sm);
+}
+
+.dash-nav a:hover,
+.dash-nav a[aria-current="page"] {
+  background: var(--surface-muted);
+  color: var(--ink);
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+.dash-split {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: var(--space-4);
+}
+
+.booking-list,
+.notice-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-3);
+}
+
+.booking-list article,
+.notice-list li {
+  display: grid;
+  gap: 0.35rem;
+  padding: var(--space-4);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.notice-list li[data-read="false"] {
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--line));
+  background: #fff9f6;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.avatar {
+  width: 8rem;
+  height: 8rem;
+  border-radius: var(--radius-lg);
+  display: grid;
+  place-items: center;
+  background: var(--ink);
+  color: var(--bg);
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  overflow: hidden;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 960px) {
+  .dash-layout,
+  .dash-split,
+  .profile-grid,
+  .stat-grid { grid-template-columns: 1fr 1fr; }
+
+  .dash-nav {
+    position: static;
+    display: flex;
+    overflow-x: auto;
+  }
+
+  .dash-nav a { white-space: nowrap; }
+}
+
+@media (max-width: 640px) {
+  .stat-grid,
+  .dash-split,
+  .profile-grid { grid-template-columns: 1fr; }
+}

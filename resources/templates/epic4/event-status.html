@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Event status · HotelHUB</title>
+  <meta name="description" content="Update an event booking.">
+  <link rel="stylesheet" href="../../static/css/main.css">
+</head>
+<body data-role="event-coordinator">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../static/html/home.html">
+        <span class="brand-logo"><img src="../../static/images/logo.jpg" alt="" width="573" height="573"></span>
+        <span class="brand-name">HotelHUB<span>Stay well</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="../../static/html/home.html">Home</a>
+        <a href="../epic2/rooms.html">Rooms</a>
+        <a href="events.html">Events</a>
+        <a href="../epic5/services.html">Services</a>
+        <a href="../epic3/my-bookings.html" class="for-customer">My bookings</a>
+        <a href="../../static/html/contact.html">Contact</a>
+        <a href="../epic7/dashboard.html" class="for-staff" aria-current="page">Desk</a>
+      </nav>
+      <div class="header-actions">
+        <a href="../epic1/login.html" class="btn btn-ghost for-guest">Log in</a>
+        <a href="../epic1/register.html" class="btn btn-primary for-guest">Register</a>
+        <a href="../epic1/profile.html" class="btn for-user">Account</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container page">
+      <div class="container-narrow">
+            <header class="page-header">
+      <div>
+        <p class="eyebrow">Event</p>
+        <h1>Event</h1>
+        <p>Loading event details…</p>
+      </div>
+      
+    </header>
+        <form class="card card-body form" method="post" action="event-review.html">
+          <div class="form-field">
+            <label for="status">Status</label>
+            <select id="status" name="status">
+              <option>Pending</option>
+              <option>Approved</option>
+              <option selected>Confirmed</option>
+              <option>Completed</option>
+              <option>Cancelled</option>
+              <option>Rejected</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="amount">Estimated amount (LKR)</label>
+            <input id="amount" name="estimatedAmount" type="number" min="0" step="0.01" value="250000">
+          </div>
+          <div class="form-field">
+            <label for="notes">Note to the guest</label>
+            <textarea id="notes" name="notes">The ballroom is held from 10:00 to 16:00.</textarea>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Update event</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>HotelHUB</h2>
+        <p>Hotel De Plaza, Payagala.</p>
+      </div>
+      <div>
+        <h3>Stay</h3>
+        <ul>
+          <li><a href="../epic2/rooms.html">Rooms</a></li>
+          <li><a href="events.html">Events and weddings</a></li>
+          <li><a href="../epic5/services.html">Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <ul>
+          <li>149/1, Kuda Payagala</li>
+          <li>Payagala</li>
+          <li><a href="tel:+94741152614">+94741152614</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>House</h3>
+        <ul>
+          <li><a href="../../static/html/about.html">About</a></li>
+          <li><a href="../../static/html/contact.html">Contact</a></li>
+          <li><a href="../../static/html/terms.html">Terms</a></li>
+          <li><a href="../../static/html/privacy.html">Privacy</a></li>
+          <li><a href="../../static/html/cookies.html">Cookies</a></li>
+          <li><a href="../epic1/login.html">Account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <span>© 2026 HotelHUB</span>
+      <span>Rates in LKR</span>
+    </div>
+  </footer>
+    <script src="../../static/js/nav.js"></script>
+  <script src="../../static/js/validation.js"></script>
+  <script src="../../static/js/api.js"></script>
+</body>
+</html>

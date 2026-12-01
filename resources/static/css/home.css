@@ -1,0 +1,109 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  min-height: calc(100vh - var(--header-h));
+  display: grid;
+  align-items: end;
+  padding-block: var(--space-8) var(--space-6);
+  color: #f7f2eb;
+  background:
+    linear-gradient(180deg, rgba(28, 23, 18, 0.18), rgba(28, 23, 18, 0.72)),
+    var(--hero-image, linear-gradient(145deg, #3a2a24 0%, #6b4636 48%, #1c1712 100%)) center / cover no-repeat;
+}
+
+.hero .eyebrow { color: #e7c79a; }
+.hero h1,
+.hero .display { color: #fffaf5; max-width: 12ch; }
+.hero .lede {
+  max-width: 36rem;
+  margin-top: var(--space-4);
+  color: #f0e6da;
+  font-size: 1.08rem;
+}
+
+.booking-search {
+  margin-top: var(--space-6);
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 0.8fr 0.8fr auto;
+  gap: var(--space-3);
+  align-items: end;
+  padding: var(--space-4);
+  background: color-mix(in srgb, var(--surface) 94%, transparent);
+  color: var(--ink);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.booking-search .form-field label { color: var(--ink); }
+
+.booking-search .btn {
+  min-height: 2.85rem;
+  width: 100%;
+}
+
+.intro-band {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: var(--space-7);
+  align-items: center;
+}
+
+.intro-panel {
+  aspect-ratio: 4 / 5;
+  min-height: 18rem;
+  width: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background:
+    linear-gradient(160deg, rgba(28, 23, 18, 0.05), rgba(28, 23, 18, 0.25)),
+    var(--intro-image, linear-gradient(160deg, #c8b39a, #6e5344));
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.highlight-grid,
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.highlight {
+  padding: var(--space-5);
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+}
+
+.highlight strong {
+  display: block;
+  margin-bottom: var(--space-2);
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 560;
+  color: var(--ink);
+}
+
+.contact-strip {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: var(--space-5);
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  background: var(--ink);
+  color: #f6f1ea;
+}
+
+.contact-strip p { color: #ddd4c8; }
+.contact-strip a { color: #f0d3b0; }
+
+@media (max-width: 960px) {
+  .booking-search,
+  .intro-band,
+  .highlight-grid,
+  .feature-grid,
+  .contact-strip {
+    grid-template-columns: 1fr;
+  }
+}

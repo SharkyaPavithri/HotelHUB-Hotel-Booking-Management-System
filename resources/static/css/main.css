@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,620&family=Outfit:wght@400;500;600&display=swap");
+@import url("tokens.css");
+@import url("base.css");
+@import url("utilities.css");
+@import url("layout.css");
+@import url("components.css");
+@import url("home.css");
+@import url("rooms.css");
+@import url("booking.css");
+@import url("events.css");
+@import url("services.css");
+@import url("auth.css");
+@import url("dashboard.css");
+@import url("admin.css");
+@import url("payments.css");

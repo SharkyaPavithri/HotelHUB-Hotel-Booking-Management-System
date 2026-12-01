@@ -1,0 +1,90 @@
+.pay-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 0.7fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.balance-card {
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.balance-card .due {
+  margin-top: var(--space-2);
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.invoice-sheet {
+  width: min(46rem, 100%);
+  margin-inline: auto;
+  padding: var(--space-7) var(--space-6);
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.invoice-top,
+.invoice-parties {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-5);
+}
+
+.invoice-top {
+  padding-bottom: var(--space-4);
+  margin-bottom: var(--space-5);
+  border-bottom: 1px solid var(--line);
+}
+
+.invoice-brand {
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  letter-spacing: -0.03em;
+}
+
+.invoice-sheet table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: var(--space-5);
+}
+
+.invoice-sheet th,
+.invoice-sheet td {
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+.invoice-sheet td:last-child,
+.invoice-sheet th:last-child { text-align: right; }
+
+.invoice-total {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: var(--space-4);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+@media (max-width: 800px) {
+  .pay-layout,
+  .invoice-top,
+  .invoice-parties { grid-template-columns: 1fr; display: grid; }
+  .invoice-sheet { padding: var(--space-5) var(--space-4); }
+}
+
+@media print {
+  .invoice-sheet {
+    width: auto;
+    border: 0;
+    box-shadow: none;
+    border-radius: 0;
+  }
+}

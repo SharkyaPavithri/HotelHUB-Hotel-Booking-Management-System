@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile · HotelHUB</title>
+  <meta name="description" content="Update your HotelHUB profile.">
+  <link rel="stylesheet" href="../../static/css/main.css">
+</head>
+<body data-role="customer">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../static/html/home.html">
+        <span class="brand-logo"><img src="../../static/images/logo.jpg" alt="" width="573" height="573"></span>
+        <span class="brand-name">HotelHUB<span>Stay well</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="../../static/html/home.html">Home</a>
+        <a href="../epic2/rooms.html">Rooms</a>
+        <a href="../epic4/events.html">Events</a>
+        <a href="../epic5/services.html">Services</a>
+        <a href="../epic3/my-bookings.html" class="for-customer">My bookings</a>
+        <a href="../../static/html/contact.html">Contact</a>
+        <a href="../epic7/dashboard.html" class="for-staff">Desk</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-ghost for-guest">Log in</a>
+        <a href="register.html" class="btn btn-primary for-guest">Register</a>
+        <a href="profile.html" class="btn for-user" aria-current="page">Account</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container page">
+          <header class="page-header">
+      <div>
+        <p class="eyebrow">Profile</p>
+        <h1>Keep your contact details current.</h1>
+        <p>The desk uses this name, phone, and address on bookings and invoices.</p>
+      </div>
+      
+    </header>
+      <div class="dash-layout">
+        <nav class="dash-nav" aria-label="Account">
+        <a href="dashboard.html">Overview</a>
+        <a href="../epic3/my-bookings.html">Bookings</a>
+        <a href="../epic4/event-request.html">Events</a>
+        <a href="../epic6/payment-status.html">Payments</a>
+        <a href="../epic8/notifications.html">Notifications</a>
+        <a href="profile.html" aria-current="page">Profile</a>
+      </nav>
+        <form class="card card-body form" method="post" action="profile.html" enctype="multipart/form-data">
+          <div class="alert alert-success" role="status" hidden>
+            <div><strong>Profile updated.</strong><p>Your contact details are saved.</p></div>
+          </div>
+          <div class="profile-grid">
+            <div class="avatar" aria-hidden="true"></div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="full-name">Full name</label>
+                <input id="full-name" name="fullName" type="text" required>
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required>
+              </div>
+              <div class="form-field">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="077 123 4567" required>
+              </div>
+              <div class="form-field">
+                <label for="username">Username</label>
+                <input id="username" name="username" type="text" required>
+              </div>
+              <div class="form-field span-2">
+                <label for="address">Address</label>
+                <input id="address" name="address" type="text">
+              </div>
+              <div class="form-field span-2">
+                <label for="photo">Profile photo</label>
+                <input id="photo" name="image" type="file" accept="image/*">
+              </div>
+            </div>
+          </div>
+          <div class="form-actions">
+            <a class="btn" href="logout.html">Log out</a>
+            <button class="btn" type="button" id="sign-out-everywhere">Sign out everywhere</button>
+            <button class="btn" type="button" id="download-my-data">Download my data</button>
+            <button class="btn btn-primary" type="submit">Save profile</button>
+          </div>
+          <p class="hint">Closing the account cancels pending requests and removes your login. Past bookings stay in the hotel book.</p>
+          <button class="btn btn-danger" type="button" id="close-my-account" data-confirm="Close this guest account? Pending requests will be cancelled. Past bookings stay on record.">Close my account</button>
+        </form>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>HotelHUB</h2>
+        <p>Hotel De Plaza, Payagala.</p>
+      </div>
+      <div>
+        <h3>Stay</h3>
+        <ul>
+          <li><a href="../epic2/rooms.html">Rooms</a></li>
+          <li><a href="../epic4/events.html">Events and weddings</a></li>
+          <li><a href="../epic5/services.html">Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <ul>
+          <li>149/1, Kuda Payagala</li>
+          <li>Payagala</li>
+          <li><a href="tel:+94741152614">+94741152614</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>House</h3>
+        <ul>
+          <li><a href="../../static/html/about.html">About</a></li>
+          <li><a href="../../static/html/contact.html">Contact</a></li>
+          <li><a href="../../static/html/terms.html">Terms</a></li>
+          <li><a href="../../static/html/privacy.html">Privacy</a></li>
+          <li><a href="../../static/html/cookies.html">Cookies</a></li>
+          <li><a href="login.html">Account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <span>© 2026 HotelHUB</span>
+      <span>Rates in LKR</span>
+    </div>
+  </footer>
+    <script src="../../static/js/nav.js"></script>
+  <script src="../../static/js/validation.js"></script>
+  <script src="../../static/js/api.js"></script>
+</body>
+</html>
